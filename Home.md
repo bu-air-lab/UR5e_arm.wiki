@@ -30,5 +30,5 @@ https://github.com/bu-air-lab/UR5e_arm/blob/master/images/6_3.png
 And click on “Network”:
 ![](https://github.com/bu-air-lab/UR5e_arm/blob/master/images/6_4.png)
 And you should see the image below where the green tick mark shows the robot is connected to the network and you can write down the IP:
-https://github.com/bu-air-lab/UR5e_arm/blob/master/images/6_5.png
+![](https://github.com/bu-air-lab/UR5e_arm/blob/master/images/6_5.png)
 Now go to the README for the rest of the instructions.
